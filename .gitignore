@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/obj/Release/netcoreapp2.1
+/bin/Debug
+/.vs
+/obj
+*.user
